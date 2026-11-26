@@ -1,0 +1,43 @@
+name: Source checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m unittest discover -s tests -p "test_*.py"
+      - run: node tests/test_voice_extension.cjs
+      - run: node tests/test_voice_owned_chats.cjs
+      - run: node tests/test_voice_end_ui.cjs
+      - run: node tests/test_voice_menu_events.cjs
+      - run: python scripts/audit_release.py
+  upstream-hooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: SPAWNRYS-ban/ytm-alice
+          ref: 3bd066221850231e9acad50f0ea63fc7cda6d0eb
+          path: .local/ytm-alice
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: .local/ytm-alice/source/go.mod
+          cache-dependency-path: .local/ytm-alice/source/go.sum
+      - run: python integrations/ytm-alice/apply.py .local/ytm-alice
+      - run: go test -run 'TestGPTPrefixIsolation|TestExplicitYouTubeRouting' .
+        working-directory: .local/ytm-alice/source

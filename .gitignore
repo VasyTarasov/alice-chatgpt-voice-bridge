@@ -1,0 +1,26 @@
+# Local configuration, device access and browser state
+.local/
+.venv/
+build/
+dist/
+runtime/config.json
+runtime/voice-runtime.json
+runtime/local_paths.json
+runtime/browser-broker.json
+*.new
+*.log
+__pycache__/
+*.pyc
+*.pem
+*.key
+*.p12
+*.pfx
+*.session*
+*.sqlite*
+*.db*
+*ed25519*
+*rsa*
+*.wav
+*.pcm
+*.so
+*.exe

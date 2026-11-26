@@ -1,0 +1,4 @@
+{
+  "browser_profile": ".local/browser-profile",
+  "browser_lock": ".local/browser.lock"
+}

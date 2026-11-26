@@ -1,0 +1,26 @@
+name: Ошибка интеграции
+description: Модель, версия, воспроизводимый сценарий без личных данных
+body:
+  - type: markdown
+    attributes:
+      value: Не публикуйте ключи, cookies, профиль Chrome, записи речи, личные IP и URL чатов.
+  - type: input
+    id: device
+    attributes:
+      label: Модель и прошивка
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия комплекта, расширения и Chrome
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги и ожидаемое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Обезличенные поля готовности и ошибка

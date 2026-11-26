@@ -1,0 +1,54 @@
+{
+  "action": {
+    "default_title": "Connect this ChatGPT Voice tab to Alice"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "microphone.js"
+      ],
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "js": [
+        "session-policy.js",
+        "ui-actions.js",
+        "transport.js"
+      ],
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    }
+  ],
+  "description": "Dedicated ChatGPT tab audio bridge to your Alice speaker. No account or cookie access.",
+  "host_permissions": [
+    "http://127.0.0.1:8770/*"
+  ],
+  "manifest_version": 3,
+  "name": "Alice ChatGPT Voice Bridge",
+  "permissions": [
+    "activeTab",
+    "tabCapture",
+    "storage"
+  ],
+  "version": "0.5.3",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "pcm-worklet.js"
+      ],
+      "matches": [
+        "https://chatgpt.com/*"
+      ]
+    }
+  ]
+}

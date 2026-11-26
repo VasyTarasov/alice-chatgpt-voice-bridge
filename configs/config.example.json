@@ -1,0 +1,23 @@
+{
+  "port": 8767,
+  "listen": "127.0.0.1",
+  "known_hosts": ".local/known_hosts",
+  "stations": [
+    {
+      "id": "1",
+      "name": "Мини 1",
+      "host": "192.0.2.10",
+      "ssh_port": 2222,
+      "player_port": 24721,
+      "key": ".local/keys/station1_ed25519"
+    },
+    {
+      "id": "2",
+      "name": "Мини 2",
+      "host": "192.0.2.11",
+      "ssh_port": 2222,
+      "player_port": 24721,
+      "key": ".local/keys/station2_ed25519"
+    }
+  ]
+}

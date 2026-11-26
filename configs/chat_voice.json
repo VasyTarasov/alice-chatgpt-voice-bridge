@@ -1,0 +1,9 @@
+{
+  "provider": "chatgpt_browser_voice",
+  "enabled": false,
+  "short_chat_alias": false,
+  "idle_timeout_seconds": 120,
+  "conversation_policy": "one_station_at_a_time",
+  "audio_capture": false,
+  "store_transcripts": false
+}
