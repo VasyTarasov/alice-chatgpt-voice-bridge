@@ -60,7 +60,7 @@ clang --target=arm-linux-gnueabihf -march=armv7-a -mfpu=neon \
 
 ```powershell
 git clone https://github.com/SPAWNRYS-ban/ytm-alice.git .local/ytm-alice
-git -C .local/ytm-alice checkout ea5991a4c9e06d5b7143c58f55c171922b3d6cd8
+git -C .local/ytm-alice checkout 3bd066221850231e9acad50f0ea63fc7cda6d0eb
 .\.venv\Scripts\python.exe integrations/ytm-alice/apply.py .local/ytm-alice
 Push-Location .local/ytm-alice/source
 $env:GOOS='linux'; $env:GOARCH='arm64'; $env:CGO_ENABLED='0'

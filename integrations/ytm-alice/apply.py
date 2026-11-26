@@ -3,7 +3,7 @@ import argparse,shutil,subprocess
 from pathlib import Path
 from chatgpt_hook_patch import apply as hook
 from voice_gate_patch import apply as music_gate
-BASE='ea5991a4c9e06d5b7143c58f55c171922b3d6cd8'
+BASE='3bd066221850231e9acad50f0ea63fc7cda6d0eb'
 HERE=Path(__file__).resolve().parent
 def main():
  p=argparse.ArgumentParser();p.add_argument('checkout',type=Path);args=p.parse_args();checkout=args.checkout.resolve()
