@@ -4,8 +4,6 @@
 
 [English](README.en.md) · [Установка](docs/SETUP.md) · [Устройство](docs/ARCHITECTURE.md) · [Проверки](docs/VALIDATION.md) · [Проблемы и решения](docs/TROUBLESHOOTING.md)
 
-Автор интеграции — **[VasyTarasov](https://github.com/VasyTarasov)**.
-
 Экспериментальный Windows-мост между микрофоном/динамиком рутированной колонки и **веб-версией ChatGPT Voice**. Разговор запускается по явной команде; обычные ответы Алисы сохраняются. Платный API-ключ не нужен: используется собственный вход пользователя в ChatGPT, доступность Voice и ограничения его аккаунта.
 
 Это исходный комплект интеграции для самостоятельной настройки. Получение root, универсальная прошивка и установщик «одной кнопкой» в него не входят.
@@ -69,9 +67,5 @@
 ## Благодарности и использование
 
 Интеграция использует идеи и интерфейсы проектов [Alisa Voice](https://github.com/rison1337/Alisa-ChatGPT-voice-assistant), [ytm-alice](https://github.com/SPAWNRYS-ban/ytm-alice) и [YAM](https://github.com/nyakokitsu/yam). Их авторство сохраняется; это самостоятельный комплект Windows-интеграции, не официальный продукт OpenAI или Яндекса. [Происхождение компонентов](THIRD_PARTY.md).
-
-Оригинальный код интеграции — MIT. Если проект помог, укажите автора и ссылку:
-
-> VasyTarasov. Alice ChatGPT Voice Bridge, v0.1.0 (2026). https://github.com/VasyTarasov/alice-chatgpt-voice-bridge
 
 Для научных и технических материалов есть [CITATION.cff](CITATION.cff). Обязательные уведомления лицензии сохраняются; ссылка в описании производной работы приветствуется.
